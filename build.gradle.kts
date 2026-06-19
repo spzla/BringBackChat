@@ -59,7 +59,6 @@ dependencies {
     )
 
     modImplementation(libs.fabric.loader)
-    modImplementation(libs.fabric.api)
 }
 
 tasks.processResources {
@@ -67,7 +66,6 @@ tasks.processResources {
         "mod_id" to modId,
         "mod_version" to version,
         "fabric_loader_version" to libs.versions.fabric.loader.get(),
-        "fabric_api_version" to libs.versions.fabric.api.get(),
         "minecraft_version" to libs.versions.minecraft.get(),
     )
 
@@ -97,8 +95,5 @@ modrinth {
     uploadFile.set(tasks.remapJar)
     gameVersions.addAll(libs.versions.minecraft.get())
     loaders.add("fabric")
-    dependencies {
-        required.project("fabric-api")
-    }
     syncBodyFrom = rootProject.file("README.md").readText()
 }
