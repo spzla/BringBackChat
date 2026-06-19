@@ -1,10 +1,10 @@
 [versions]
 minecraft = "1.21.8" # Change this in ParchmentMC too
+minecraftMin = "1.21.5"
+minecraftMax = "27"
 
 fabric_loader = "0.18.4"
 fabric_loom = "1.14-SNAPSHOT"
-
-fabric_api = "0.136.1+1.21.8"
 
 parchment = "2025.09.14"
 

@@ -67,6 +67,8 @@ tasks.processResources {
         "mod_version" to version,
         "fabric_loader_version" to libs.versions.fabric.loader.get(),
         "minecraft_version" to libs.versions.minecraft.get(),
+        "minecraft_min_version" to libs.versions.minecraftMin.get(),
+        "minecraft_max_version" to libs.versions.minecraftMax.get(),
     )
 
     inputs.properties(map)
